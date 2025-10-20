@@ -1,0 +1,74 @@
+1 - Zipper Barrel
+2 - Mag holder, visual only
+3 - Side underbarrel accessory? +fire rate
+4 - Side panel, +fire rate
+5 - Barrel side panel, +acc
+6 - Grip/mag metal piece, visual only
+7 - S23 Barrel
+8 - Bonn-91 Barrel
+9 - Hyperion Shield
+10 - Hyperion Ricochet Shield 
+11 - Hyperion Absorb Shield
+12 - Hyperion Amp Shield
+13 - Revolver style mag, +reload, +damage, 16 capacity
+14 - Another mag, Minus reload, 20 capacity, +damage
+15 - Fragging - Damage up, acc up, reload down, firerate down, mag down
+16 - COV Mag
+17 - Ripper Mag
+18 - Torgue Gyrogets
+19 - Torgue Sticky mags
+20 - No visual, +reload speed
+21 - no visual, +fire rate
+22 - no visual, +reload speed
+23 - no visual, -reload speed
+24 - no visual, -fire rate
+25 - Ironsight with holo top
+26 - Basic glass sight
+27 - Holo sight
+28 - Scope Sight
+29 - Scope Sight
+30 - Ring thing, +damage
+31 - Some kinda rod, +reload speed
+32 - Part with a wire, no effect
+33 - Accessory thing, no effect
+34 - Ring thing, +damage
+35 - Rod, +reload speed
+36 - Part with a wire, no effect
+37 - Accessory thing, no effect
+38 - Body
+39 - Body
+40 - Body
+41 - Hyperion Grip
+42 - Base Grip
+43 - Base Grip
+44 - Base Grip
+45 - Underbarrel Switch Piece
+46 - Atlas tracker grenades
+47 - Tac Knife Alt Fire
+48 - Taser Alt Fire
+49 - Foregrip, +fire rate
+50 - Barrel stabilizer, +acc
+51 - Daedalus Secondary Fire - SMG
+52 - Daedalus Secondary Fire - AR
+53 - Daedalus Secondary Fire - Sniper
+57 - Forceful, -damage, +reload, -firerate, 3.2/s
+58 - Forceful, -damage, +reload, -fire rate, 2.4/s
+60 - S23 Barrel tip, +damage
+61 - Barrel stabilizer, +acc
+62 - Barrel accessory, +fire rate
+63 - Barrel accessory, +fire rate
+64 - Bonn-91 Barrel tip, +damage
+65 - Bonn-91 barrel accessory, +25% crit damage
+66 - Wing spike, +acc
+67 - S23 Barrel accessory, +acc
+68 - Jakobs Ricochet
+69 - Tediore base
+70 - Tediore shooting
+71 - Tediore MIRV
+72 - Tediore shot to increase damage
+73 - Armored - Visual only, no effect
+74 - Atlas tracker darts
+75 - Demolition Charge alt fire
+76 - Underbarrel piece, damage up
+77 - Daedalus Secondary Fire - Shotgun
+78 - Rangefinder Barrel
