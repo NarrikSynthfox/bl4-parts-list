@@ -3,3 +3,5 @@ deserialized_lists_base_guns.txt
 inventory.txt
 part_gen_with_barrel.py
 part_inventory_gen.py
+base_gun_gen.py
+part_gen_scripts.zip

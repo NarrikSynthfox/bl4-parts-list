@@ -1,6 +1,6 @@
 1 - Zipper Barrel
 2 - Mag holder, visual only
-3 - Side underbarrel accessory? +fire rate
+3 - Side underbarrel accessory, looks to work for both barrels +fire rate
 4 - Side panel, +fire rate
 5 - Barrel side panel, +acc
 6 - Grip/mag metal piece, visual only
@@ -22,19 +22,19 @@
 22 - no visual, +reload speed
 23 - no visual, -reload speed
 24 - no visual, -fire rate
-25 - Ironsight with holo top
+25 - Ironsight with holo top, seems to not roll with scope accessories
 26 - Basic glass sight
 27 - Holo sight
 28 - Scope Sight
 29 - Scope Sight
-30 - Ring thing, +damage
-31 - Some kinda rod, +reload speed
-32 - Part with a wire, no effect
-33 - Accessory thing, no effect
-34 - Ring thing, +damage
-35 - Rod, +reload speed
-36 - Part with a wire, no effect
-37 - Accessory thing, no effect
+30 - Ring thing, +damage - 26
+31 - Some kinda rod, +reload speed - 26
+32 - Part with a wire, no effect - 28
+33 - Accessory thing, no effect - 28
+34 - Ring thing, +damage - 27
+35 - Rod, +reload speed - 27
+36 - Part with a wire, no effect - 29
+37 - Accessory thing, no effect - 29
 38 - Body
 39 - Body
 40 - Body
@@ -59,7 +59,7 @@
 63 - Barrel accessory, +fire rate
 64 - Bonn-91 Barrel tip, +damage
 65 - Bonn-91 barrel accessory, +25% crit damage
-66 - Wing spike, +acc
+66 - Underbarrel attachment point, +acc
 67 - S23 Barrel accessory, +acc
 68 - Jakobs Ricochet
 69 - Tediore base
